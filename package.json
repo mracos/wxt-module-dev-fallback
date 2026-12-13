@@ -1,6 +1,6 @@
 {
   "name": "wxt-module-dev-fallback",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "WXT module that keeps an MV3 dev build's content scripts working with the dev server stopped: lists them in the dev manifest and runs each once per page.",
   "type": "module",
   "exports": {
